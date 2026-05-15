@@ -28,7 +28,7 @@ export default async function ExitoPage({ searchParams }: PageProps) {
   }
 
   return (
-    <div className="flex min-h-full flex-1 flex-col items-center justify-center px-4 py-16">
+    <div className="flex min-h-dvh flex-1 flex-col items-center justify-center px-4 py-16">
       <div className="w-full max-w-md rounded-2xl border border-zinc-200/90 bg-white/90 p-8 shadow-sm backdrop-blur-sm dark:border-zinc-800 dark:bg-zinc-950/90">
         <p className="text-lg font-medium leading-relaxed text-zinc-900 dark:text-zinc-50">
           Hola {name}, no eres un bot.
