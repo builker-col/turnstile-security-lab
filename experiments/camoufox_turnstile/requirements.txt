@@ -1,2 +1,0 @@
-# Pin mínima acorde al plan; sube el pin si necesitas API más reciente.
-camoufox>=0.4.11,<0.5

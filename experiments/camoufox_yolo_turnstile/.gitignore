@@ -1,0 +1,8 @@
+# Artefactos legacy (antes de results/runs); se puede borrar si ya no usas esta ruta
+artifacts/
+
+# Salidas por ejecución (metadatos + capturas); este README sí se versiona
+results/runs/
+
+# Pesos YOLO locales (suelen ser grandes; no versionar sin LFS)
+
